@@ -3,6 +3,7 @@
 The full prompt behind every build, free: https://xbtnoah.github.io/prompts/
 
 - [Night racer](https://xbtnoah.github.io/prompts/racer/)
+- [A creature with real fur](https://xbtnoah.github.io/prompts/creature/)
 - [Tornado you can steer](https://xbtnoah.github.io/prompts/tornado/)
 - [Endless canyon flight](https://xbtnoah.github.io/prompts/canyon-plane/)
 
